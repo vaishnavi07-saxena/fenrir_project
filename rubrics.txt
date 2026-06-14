@@ -1,0 +1,210 @@
+RUBRICS
+=======
+Project : Brewbird 2025 Annual Sales Data Cleaning, Analysis, and Reporting
+Format  : Each item has an id, a description, and a score field.
+Scale   : 0 to 10 as defined at the bottom of this file.
+Rule    : Every item is derived only from instructions.md. No extra criteria added.
+
+--------------------------------------------------------------------------------
+PART 1 : DATA CLEANING
+--------------------------------------------------------------------------------
+
+id          : cleaned_file_present
+description : The file named Brewbird_Data_CleanedOrders_v1.csv is present in the delivery.
+score       : [ ]
+note        : 
+
+id          : no_duplicate_order_ids
+description : No two rows in the cleaned dataset share the same order_id value.
+score       : [ ]
+note        : 
+
+id          : date_format_iso
+description : Every value in the order_date column of the cleaned dataset uses the format YYYY-MM-DD.
+score       : [ ]
+note        : 
+
+id          : customer_type_values
+description : The customer_type column in the cleaned dataset contains only the value New or the value Returning.
+score       : [ ]
+note        : 
+
+id          : no_blank_total_amount
+description : No value in the total_amount column of the cleaned dataset is blank.
+score       : [ ]
+note        : 
+
+id          : all_twelve_months_present
+description : The cleaned dataset contains at least one record dated in each of the twelve months of 2025.
+score       : [ ]
+note        : 
+
+id          : original_column_headers_preserved
+description : The column names in the cleaned file match the column names in the raw input file exactly.
+score       : [ ]
+note        : 
+
+id          : cleaned_file_is_csv
+description : The cleaned dataset is delivered as a CSV file.
+score       : [ ]
+note        : 
+
+--------------------------------------------------------------------------------
+PART 2 : ANALYSIS WORKBOOK
+--------------------------------------------------------------------------------
+
+id          : workbook_file_present
+description : The file named Brewbird_Analysis_Workbook_v1.xlsx is present in the delivery.
+score       : [ ]
+note        : 
+
+id          : workbook_opens_without_error
+description : The workbook opens without any corruption message or file error.
+score       : [ ]
+note        : 
+
+id          : kpi_summary_present
+description : The workbook contains a clearly labelled KPI summary section or sheet.
+score       : [ ]
+note        : 
+
+id          : kpi_total_revenue
+description : The KPI summary section reports Total Revenue.
+score       : [ ]
+note        : 
+
+id          : kpi_total_orders
+description : The KPI summary section reports Total Orders.
+score       : [ ]
+note        : 
+
+id          : kpi_average_order_value
+description : The KPI summary section reports Average Order Value.
+score       : [ ]
+note        : 
+
+id          : kpi_returning_customer_rate
+description : The KPI summary section reports Returning Customer Rate.
+score       : [ ]
+note        : 
+
+id          : kpi_subscription_order_share
+description : The KPI summary section reports Subscription Order Share.
+score       : [ ]
+note        : 
+
+id          : pivot_revenue_by_category
+description : The workbook contains a pivot table that shows total revenue broken down by product category.
+score       : [ ]
+note        : 
+
+id          : pivot_revenue_by_month
+description : The workbook contains a pivot table that shows total revenue broken down by calendar month.
+score       : [ ]
+note        : 
+
+id          : data_dictionary_sheet_present
+description : The workbook contains a sheet named Data Dictionary that defines every column in the cleaned CSV.
+score       : [ ]
+note        : 
+
+id          : dashboard_sheet_present
+description : The workbook contains a sheet named Dashboard.
+score       : [ ]
+note        : 
+
+id          : dashboard_has_filter
+description : The Dashboard sheet includes at least one working slicer or dropdown filter that changes what is displayed.
+score       : [ ]
+note        : 
+
+--------------------------------------------------------------------------------
+PART 3 : CHART FILES
+--------------------------------------------------------------------------------
+
+id          : six_chart_files_present
+description : Exactly six PNG files are present in the delivery.
+score       : [ ]
+note        : 
+
+id          : chart_monthly_revenue_trend
+description : A PNG file named monthly_revenue_trend.png is present in the delivery.
+score       : [ ]
+note        : 
+
+id          : chart_revenue_by_category
+description : A PNG file named revenue_by_category.png is present in the delivery.
+score       : [ ]
+note        : 
+
+id          : chart_new_vs_returning
+description : A PNG file named new_vs_returning.png is present in the delivery.
+score       : [ ]
+note        : 
+
+id          : chart_revenue_by_region
+description : A PNG file named revenue_by_region.png is present in the delivery.
+score       : [ ]
+note        : 
+
+id          : chart_channel_split
+description : A PNG file named channel_split.png is present in the delivery.
+score       : [ ]
+note        : 
+
+id          : chart_top_products
+description : A PNG file named top_products.png is present in the delivery.
+score       : [ ]
+note        : 
+
+--------------------------------------------------------------------------------
+PART 4 : INSIGHTS REPORT
+--------------------------------------------------------------------------------
+
+id          : report_file_present
+description : The file named Brewbird_Insights_Report_2025.pdf is present in the delivery.
+score       : [ ]
+note        : 
+
+id          : report_page_length
+description : The report is two to three pages long.
+score       : [ ]
+note        : 
+
+id          : report_names_top_revenue_months
+description : The report names the top revenue months of 2025 and states the revenue figure for the highest month.
+score       : [ ]
+note        : 
+
+id          : report_names_leading_category
+description : The report names the leading product category by total revenue across 2025.
+score       : [ ]
+note        : 
+
+id          : report_three_recommendations
+description : The report closes with at least three recommendations each followed by a specific data point from the analysis.
+score       : [ ]
+note        : 
+
+--------------------------------------------------------------------------------
+OVERALL
+--------------------------------------------------------------------------------
+
+overall_score       : [ ]
+overall_justification :
+
+--------------------------------------------------------------------------------
+RATING SCALE
+--------------------------------------------------------------------------------
+
+Score | Meaning
+------+---------------------------------------------------------------
+  0   | The item was not delivered or the file is unusable.
+  1-3 | Major problems. The deliverable misses the core requirement.
+  4-5 | Partial work. Big gaps remain even after revision.
+  6-7 | Most of the requirement is met. Only minor issues remain.
+  8-9 | High quality. The work goes a little beyond the baseline.
+ 10   | Excellent. Nothing is missing. Nothing needs to change.
+
+Write one or two sentences under each score explaining what was done well,
+what was done poorly, and what was missing.

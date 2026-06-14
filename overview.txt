@@ -1,0 +1,56 @@
+PROJECT OVERVIEW
+================
+Project Title : Brewbird 2025 Annual Sales Data Cleaning, Analysis, and Reporting
+Category      : Data & Analytics
+Budget Bracket: $50 to $100 USD
+
+Client Profile
+--------------
+Brewbird is a direct-to-consumer specialty coffee brand that sells whole bean coffee,
+ground coffee, brewing accessories, and gift sets through its website and mobile app.
+After completing its first full year of trading in 2025, the founding team needs to
+understand how the business performed before setting plans for the next quarter.
+
+Problem Statement
+-----------------
+All order data for January through December 2025 lives in a single raw CSV export.
+The file contains duplicate orders, mixed date formats, inconsistent customer type
+labels, and blank total values. No cleaned dataset, no summary metrics, and no
+visual summaries currently exist. The founders cannot make data-backed decisions
+until the data is trusted and readable.
+
+Project Goal
+------------
+A freelance data analyst is hired to take that one raw file, clean it into a
+trustworthy dataset, compute the key metrics the founders care about, and deliver
+the year-end story through charts, an interactive dashboard, and a short written
+report. The audience is non-technical, so clarity beats complexity at every step.
+
+Scope Summary
+-------------
+The analyst works entirely from the supplied raw CSV and produces nine output files
+across four parts:
+
+  Part 1 - Data Cleaning       : One cleaned CSV file
+  Part 2 - Analysis Workbook   : One XLSX workbook with KPIs, pivot tables,
+                                  data dictionary, and dashboard
+  Part 3 - Exported Charts     : Six PNG chart files
+  Part 4 - Insights Report     : One PDF report (two to three pages)
+
+All deliverables are digital files. No live application, no database, and no new
+data collection is required.
+
+Audience
+--------
+The primary readers of the final outputs are the two Brewbird founders. They are
+comfortable reading charts and summaries but have no background in data tools or
+statistics. Plain language and visual clarity are mandatory.
+
+Timeline
+--------
+All nine deliverable files are due in a single delivery. No staged handoffs.
+
+Budget
+------
+This task falls in the $50 to $100 USD bracket. The scope, depth of analysis, and
+number of deliverables reflect that bracket.
